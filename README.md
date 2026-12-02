@@ -71,6 +71,7 @@
 - [AI traffic control compared: Cloudflare vs Akamai vs Vercel](https://www.vozai.net/en/tool-comparisons/ai-bot-traffic-control-cloudflare-akamai-vercel-2026/) - Three vendors, nearly the same three-way split under different names; granularity, hard-block support, and which setup fits which seller
 - [Salesforce 2026 holiday forecast: 20% of traffic from AI agents](https://www.vozai.net/en/seo/salesforce-2026-holiday-ai-agent-traffic-forecast/) - What the projection actually counts, the 6.2% vs 3.9% brand-agent sales gap, and four checks to run before Cyber Week
 - [BFCM 2026 results: AI traffic doubled and converted 68-72% better](https://www.vozai.net/en/seo/bfcm-2026-ai-traffic-results-december-review/) - Adobe and Salesforce actuals vs the October forecasts, what the definitions leave out, and how to rerun the comparison in GA4
+- [MadeBuyable](https://madebuyable.com) - Free AI-shopping readiness audit for online stores: structured product data, policy pages and agent-checkout (UCP/ACP) signals that AI assistants use.
 
 ## Ad Copy & Creative
 
