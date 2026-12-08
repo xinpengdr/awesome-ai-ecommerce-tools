@@ -302,6 +302,8 @@
 - [Salsify vs Feedonomics vs Productsup](https://www.vozai.net/en/tool-comparisons/ai-product-feed-enrichment-tools-2026/) - Product data enrichment tools compared on positioning, managed vs self-serve delivery, and agentic destinations, plus when you need none of them
 - [Ecommerce MCP servers compared 2026](https://www.vozai.net/en/tool-comparisons/ecommerce-mcp-servers-comparison-2026/) - Which servers actually write vs only read: confirmed Klaviyo, Omnisend, Salsify and TikTok Ads boundaries plus a 6-step test checklist
 
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for autonomous virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints ([GitHub](https://github.com/IMBAwallet/agent-mcp))
+
 ### AI Customer Service
 
 - [Intercom Fin for E-commerce](https://www.intercom.com/) - AI agent that handles pre-purchase discovery and post-purchase support in one conversation thread (launched May 8, 2026; 10% conversation-to-order rate, AOV +20%). [How AI turns support into a sales channel](https://www.vozai.net/en/email-crm/intercom-fin-ecommerce-ai-support-guide/)
