@@ -119,6 +119,7 @@
 - [Salesforce](https://www.salesforce.com/) - Enterprise CRM with AI-powered marketing. [Agentforce Commerce playbook](https://www.vozai.net/en/email-crm/salesforce-agentforce-commerce-connected-journeys/) | [Acquiring Braze for $5.66B: what changes for email and CRM buyers](https://www.vozai.net/en/email-crm/salesforce-acquires-braze-email-crm-impact/)
 - [Customer.io](https://customer.io/) - Event-driven messaging platform with a single-prompt AI Agent. [Customer.io AI Agent vs Klaviyo Marketing Agent](https://www.vozai.net/en/tool-comparisons/customer-io-ai-agent-vs-klaviyo-marketing-agent/)
 - [Braze](https://www.braze.com/) - Enterprise cross-channel engagement platform with predictive churn and purchase models. [Wiring Predictive Churn and Predictive Purchases into Canvas](https://www.vozai.net/en/email-crm/braze-sage-ai-ecommerce-retention/) | [Salesforce acquisition: contract and migration checklist](https://www.vozai.net/en/email-crm/salesforce-acquires-braze-email-crm-impact/)
+- [Poptin](https://www.poptin.com/) - Ecommerce email campaigns, audience segmentation, signup popups and forms. [Claude campaign guide](https://www.poptin.com/blog/send-email-marketing-campaigns-claude-poptin/)
 
 ### Email Sequences & Automation
 
