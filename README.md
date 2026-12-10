@@ -27,6 +27,7 @@
 
 ### SEO Tools
 
+- [500Toolbox UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) - Free UTM link builder for tagging campaign URLs across marketplaces and ad platforms, with no signup. Part of 500Toolbox, a free library of 500+ online tools for sellers and marketers.
 - [Dondo](https://www.dondo.com/) - Cross-platform ecommerce product SEO and AI-search readiness with product-photo and description drafts reviewed before supported publishing or export.
 - [Semrush](https://www.semrush.com/) - All-in-one SEO platform with keyword research, site audit, and competitive analysis. [Semrush vs Surfer SEO](https://www.vozai.net/en/tool-comparisons/surfer-seo-vs-semrush/) | [Semrush vs Ahrefs 2026](https://www.vozai.net/en/tool-comparisons/semrush-vs-ahrefs-ai-visibility-2026/)
 - [Screpy](https://screpy.com/) - Technical audits, rank tracking, Core Web Vitals, and monitoring for ecommerce sites. [Guide](https://screpy.com/docs/guides/getting-started/first-crawl)
