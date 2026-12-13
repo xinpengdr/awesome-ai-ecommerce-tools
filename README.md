@@ -138,6 +138,7 @@
 - [AI dynamic email content](https://www.vozai.net/en/email-crm/ai-dynamic-email-content/) - Personalize email blocks per recipient
 - [Email metrics beyond open rate](https://www.vozai.net/en/email-crm/ai-email-metrics-beyond-open-rate/) - Metrics that actually matter in 2026
 - [2026 Gmail/Yahoo sender requirements](https://www.vozai.net/en/email-crm/gmail-yahoo-sender-requirements-2026-ecommerce/) - Compliance guide for e-commerce senders
+- [FairValid MCP](https://fairvalid.com/help/mcp) - Hosted tools for AI assistants to verify supplied email lists before marketing workflows; account required, 300 shared free credits monthly with paid additional usage. [Official setup guide](https://fairvalid.com/help/mcp)
 - [Gmail Gemini AI era: how content format affects inbox placement](https://www.vozai.net/en/email-crm/gmail-gemini-ai-email-deliverability-2026/) - Gemini summarizes and prioritizes emails before users see them; what that means for cart abandonment and promo campaigns
 - [AI inboxes are filtering your emails](https://www.vozai.net/en/email-crm/ai-inbox-email-marketing-strategy/) - How to adapt email marketing for AI-powered inbox filtering in 2026
 - [Zero-party data quizzes for segmentation](https://www.vozai.net/en/email-crm/zero-party-data-quiz-email-segmentation/) - Product recommendation quizzes that actually segment your email list
