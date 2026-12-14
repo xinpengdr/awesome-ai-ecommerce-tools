@@ -144,6 +144,7 @@
 - [Agentic checkout breaks email CRM](https://www.vozai.net/en/email-crm/agentic-checkout-first-party-data-crm-gap/) - When shoppers buy via Perplexity, ChatGPT, or Google AI Mode you may lose email and consent; how to reconnect post-purchase flows
 - [Black Friday 2026 email and SMS send plan](https://www.vozai.net/en/email-crm/black-friday-2026-email-sms-six-week-send-plan/) - Six-week calendar from list cleanup to the Cyber Monday follow-up
 - [The personalization trust ceiling](https://www.vozai.net/en/email-crm/ai-personalization-trust-gap-consumer-consent-2026/) - 27% of shoppers give AI agents nothing and 43% cut ties over data misuse; designing an email track that works without behavioral tracking
+- [Email Validation LLC](https://email-validation.org/) - Check addresses in a Shopify customer CSV before import or an email campaign; prepaid bulk verification. [Guide](https://email-validation.org/guides/clean-email-list-shopify/)
 
 ### In-App CRM
 
