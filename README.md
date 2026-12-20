@@ -189,6 +189,7 @@
 
 ### AI Photography Tools
 
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) - Draft a store poster from an authorized product photo and let the shop review it in a branded workspace. [Chinese guide](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx).
 - [Photoroom](https://www.photoroom.com/) - Industry-leading AI background removal and product photography. [AI photography tools comparison](https://www.vozai.net/en/tool-comparisons/ai-product-photography-tools-comparison/)
 - [Pebblely](https://www.pebblely.com/) - AI product photography with scene generation. [Tools comparison](https://www.vozai.net/en/tool-comparisons/ai-product-photography-tools-comparison/)
 - [Claid.ai](https://claid.ai/) - AI image enhancement and background generation. [Tools comparison](https://www.vozai.net/en/tool-comparisons/ai-product-photography-tools-comparison/)
