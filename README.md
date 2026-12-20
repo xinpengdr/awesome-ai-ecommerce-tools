@@ -24,6 +24,7 @@
 - [Amazon Rufus](https://www.amazon.com/) - Amazon's in-app AI shopping assistant, used by 250M+ shoppers. [Optimization guide](https://www.vozai.net/en/seo/amazon-rufus-optimization-guide/)
 - [Amazon Alexa for Shopping](https://www.amazon.com/) - Agentic assistant that replaced Rufus (May 2026), buys on the shopper's behalf incl. cross-retailer "Buy for Me". [Merchant visibility playbook](https://www.vozai.net/en/seo/amazon-alexa-for-shopping-agent-merchant-playbook/) | [Prime Day 2026 Listing optimization guide](https://www.vozai.net/en/tool-comparisons/amazon-alexa-shopping-prime-day-2026-optimization/)
 - [ChatGPT Search](https://chat.openai.com/) - OpenAI's conversational search with product citations. [How to get cited](https://www.vozai.net/en/seo/geo-for-ai-search-citations/) | [ChatGPT shopping pivot to discovery](https://www.vozai.net/en/seo/chatgpt-shopping-pivot-product-discovery-dtc-visibility/) | [GPT-5.5 Instant default & product visibility](https://www.vozai.net/en/seo/gpt-5-5-instant-chatgpt-shopping-visibility/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ### SEO Tools
 
