@@ -88,6 +88,7 @@
 - [Pacvue Agent](https://pacvue.com/) - AI agent for Amazon retail media with governed execution and plain-language AMC queries. [Governed execution guide](https://www.vozai.net/en/ads-copy/pacvue-agent-amazon-retail-media-governed-execution/)
 - [Ads in AI answers: Bing AI Overviews vs Google AI Mode vs ChatGPT](https://www.vozai.net/en/tool-comparisons/ai-answer-ads-bing-ai-overviews-vs-google-ai-mode-vs-chatgpt-2026/) - Setup, markets, cost model and a test order for small sellers
 - [Snapchat Ads](https://businesshelp.snapchat.com/) - Conversational AI advertising for Gen Z audiences. [AI Sponsored Snaps + AR try-on: DTC brand entry guide 2026](https://www.vozai.net/en/ads-copy/snapchat-ai-sponsored-snaps-ecommerce-2026/) | [Smart Assistant, agentic DPA & MCP server: June 2026 suite guide](https://www.vozai.net/en/ads-copy/snapchat-smart-assistant-ai-ads-suite/)
+- [Sprites](https://www.sprites.ai) - AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
 
 ### AI Ad Copy Generation
 
