@@ -267,6 +267,7 @@
 ### eBay
 
 - [eBay Neural Listing Engine](https://www.vozai.net/en/seo/ebay-neural-listing-engine-guide/) - eBay's AI-powered product listing system
+- [SoldFetch eBay MCP Server](https://soldfetch.com/ebay-mcp-server) - Compare sold and active eBay listings from an MCP client using a SoldFetch API key. [Setup guide](https://soldfetch.com/docs/guides/ai-agents)
 
 ### Etsy
 
