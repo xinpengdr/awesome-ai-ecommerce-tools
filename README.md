@@ -173,6 +173,7 @@
 - [Claude](https://claude.ai/) - Anthropic's model, preferred for nuanced brand voice. [ChatGPT vs Claude comparison](https://www.vozai.net/en/tool-comparisons/chatgpt-vs-claude-for-marketing/)
 - [Jasper](https://www.jasper.ai/) - AI content platform for marketing teams. [Jasper vs Copy.ai](https://www.vozai.net/en/tool-comparisons/jasper-vs-copy-ai-comparison/)
 - [Copy.ai](https://www.copy.ai/) - AI copywriting with workflow automation. [Copy.ai vs ChatGPT](https://www.vozai.net/en/tool-comparisons/copy-ai-vs-chatgpt-marketing/) | [Does Copy.ai use ChatGPT?](https://www.vozai.net/en/ads-copy/does-copy-ai-use-chatgpt/)
+- [Sofia](https://www.sofia-post.com/en) - Drafts social captions from product photos for sellers to review and schedule. [WhatsApp guide](https://www.sofia-post.com/en/integrations/whatsapp)
 - [Writesonic](https://writesonic.com/) - AI writer with SEO optimization. [Writesonic vs Jasper](https://www.vozai.net/en/tool-comparisons/writesonic-vs-jasper-2026/)
 - [Gemini API](https://aistudio.google.com/) - Free API key for scripted bulk content. [Bulk-generate listings on the free tier](https://www.vozai.net/en/seo/gemini-api-free-tier-bulk-listing-generation/) - script + free RPD math for thousands of draft listings overnight
 
