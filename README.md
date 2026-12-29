@@ -190,6 +190,8 @@
 - [Claude for Small Business vs ChatGPT/Gemini/Copilot](https://www.vozai.net/en/tool-comparisons/anthropic-claude-small-business-ecommerce/) - How Anthropic's small-business launch stacks up
 - [Routing marketing tasks across free LLM tiers](https://www.vozai.net/en/tool-comparisons/free-llm-tiers-marketing-task-routing/) - Split work across ChatGPT, Claude, and Gemini free tiers to run daily copy at $0 without hitting any cap
 
+- [Shuka Planet](https://shukaplanet.com) - Compare ChatGPT Plus, Claude Pro and Gemini subscription prices across Chinese card shops with warranty and payment-risk notes, for sellers budgeting AI tool costs
+
 ## Product Photography & Video
 
 ### AI Photography Tools
