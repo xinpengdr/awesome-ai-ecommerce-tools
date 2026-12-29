@@ -91,6 +91,7 @@
 
 ### AI Ad Copy Generation
 
+- [AIAds](https://aiads.im/) - Browser-based AI video ads and product hook creative generator turning text or product images into short ad videos and images with no sign-up required to try.
 - [AI Facebook ad copy](https://www.vozai.net/en/ads-copy/ai-facebook-ad-copy/) - Prompt frameworks for high-converting Facebook ads
 - [AI Google Ads headlines](https://www.vozai.net/en/ads-copy/ai-google-ads-headlines/) - Generate and test Google Ads headlines with AI
 - [AI TikTok ad scripts](https://www.vozai.net/en/ads-copy/ai-tiktok-ad-scripts/) - Script templates for TikTok short-form ads
