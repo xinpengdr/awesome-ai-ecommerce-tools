@@ -189,6 +189,7 @@
 - [Claude Code weekly limit +50% sprint plan](https://www.vozai.net/en/tool-comparisons/claude-code-weekly-limit-boost-ecommerce-workflows/) - 8-week batch task list for cross-border DTC teams (May 13 to July 13, 2026)
 - [Claude for Small Business vs ChatGPT/Gemini/Copilot](https://www.vozai.net/en/tool-comparisons/anthropic-claude-small-business-ecommerce/) - How Anthropic's small-business launch stacks up
 - [Routing marketing tasks across free LLM tiers](https://www.vozai.net/en/tool-comparisons/free-llm-tiers-marketing-task-routing/) - Split work across ChatGPT, Claude, and Gemini free tiers to run daily copy at $0 without hitting any cap
+- [GoatHub 58q8 AI tool comparison](https://www.58q8.com/compare) - Side-by-side checks of AI tools across 16 dimensions (free quota, watermark, commercial use, access from China) before paying; 30 tools deep-verified, no scores
 
 ## Product Photography & Video
 
