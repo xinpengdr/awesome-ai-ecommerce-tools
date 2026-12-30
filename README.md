@@ -244,6 +244,7 @@
 - [Amazon FBM prepaid return labels from Dec 18, 2026](https://www.vozai.net/en/seo/amazon-fbm-prepaid-return-labels-december-18-2026/) - 7-day rule, returnless refund risk, and a label-vs-refund break-even for low-price items
 - [Amazon bundle policy from Jan 11, 2027](https://www.vozai.net/en/seo/amazon-bundle-policy-january-2027/) - Exceptions, authorization letters, and what to do with FBA stock
 - [Amazon AI toys pre-approval (Dec 2026)](https://www.vozai.net/en/seo/amazon-ai-toys-pre-approval-sellers-december-2026/) - Scope for under-14 generative AI toys, required evidence, and a supplier and PO checklist
+- [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) - Browser-based EU/UK VAT invoice and OSS threshold auditor for Amazon sellers with net-payout gross-up and Art. 196 reverse-charge checks. [FY2026 CLI Kit](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)
 
 ### Shopify
 
