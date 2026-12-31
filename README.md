@@ -267,6 +267,7 @@
 - [Free AI Shopify apps for small stores 2026](https://www.vozai.net/en/tool-comparisons/free-ai-shopify-apps-small-store-2026/) - Shopify Magic, Tidio Lyro, Omnisend, and Klaviyo free tiers: real limits and a working zero-budget AI stack
 - [Bloomreach Loomi Sidekick for Shopify](https://www.vozai.net/en/tool-comparisons/bloomreach-loomi-shopify-sidekick-search-ranking/) - Query-level site-search ranking diagnostics inside Shopify admin
 - [Shopify Agentic Storefronts setup guide](https://stackarchitect.xyz/blog/shopify-agentic-storefronts-setup-guide-2026/) - Step-by-step developer implementation guide for making product data schemas readable by autonomous AI shopping agents
+- [TallyDiff Shopify payout skill](https://github.com/whm8016/tallydiff-lite/tree/main/skills/shopify-payout-reconciliation) - Agent skill with a local Python check for matching Shopify Payments payouts to posted bank deposits by reference, amount and currency. [Guide](https://github.com/whm8016/tallydiff-lite#shopify-payout-reconciliation-skill)
 
 ### eBay
 
