@@ -94,6 +94,7 @@
 - [AI Facebook ad copy](https://www.vozai.net/en/ads-copy/ai-facebook-ad-copy/) - Prompt frameworks for high-converting Facebook ads
 - [AI Google Ads headlines](https://www.vozai.net/en/ads-copy/ai-google-ads-headlines/) - Generate and test Google Ads headlines with AI
 - [Google Ads campaign translation vs ChatGPT vs native speaker](https://www.vozai.net/en/tool-comparisons/google-ads-campaign-translation-vs-chatgpt-vs-native/) - Three ways to launch Search ads in a new language, with keyword and budget checks
+- [Google Ads account pauses for missing certification](https://www.vozai.net/en/ads-copy/google-ads-certification-account-pause-january-2027/) - Which products to check before January 30, 2027, and an AI prompt to screen a catalog
 - [AI TikTok ad scripts](https://www.vozai.net/en/ads-copy/ai-tiktok-ad-scripts/) - Script templates for TikTok short-form ads
 - [AI Instagram Reels ad scripts](https://www.vozai.net/en/ads-copy/ai-instagram-reels-ad-scripts/) - AI-generated scripts for Reels ads
 - [AI YouTube Shorts ad copy](https://www.vozai.net/en/ads-copy/ai-youtube-shorts-ad-copy/) - Short-form video ad copy with AI
@@ -158,6 +159,7 @@
 
 - [WhatsApp 2026 AI policy](https://www.vozai.net/en/email-crm/whatsapp-2026-ai-policy-cross-border-compliance/) - Compliance playbook for cross-border merchants using WhatsApp automation
 - [WhatsApp message pricing January 2027](https://www.vozai.net/en/email-crm/whatsapp-message-pricing-january-2027/) - Old and new rates, 10,000-message cost in nine markets, and currency deadlines
+- [TikTok Shop chat enforcement from January 4, 2027](https://www.vozai.net/en/email-crm/tiktok-shop-customer-chat-enforcement-january-2027/) - Scripts to retire, a chatbot audit prompt, and US vs Southeast Asia reply deadlines
 - [EU AI Act Article 50 compliance](https://www.vozai.net/en/seo/eu-ai-act-article-50-ecommerce-ad-compliance/) - AI-generated product images, video ads, and chatbots must carry C2PA metadata + visible disclosure for EU consumers (enforceable August 2, 2026)
 
 ### SMS Marketing
@@ -189,6 +191,7 @@
 - [GPT-5.4 vs Claude 4.6 vs Gemini 3.1 for e-commerce](https://www.vozai.net/en/tool-comparisons/gpt5-vs-claude4-vs-gemini3-ecommerce/) - Head-to-head benchmark for e-commerce tasks
 - [2026 AI marketing stack](https://www.vozai.net/en/tool-comparisons/ai-ecommerce-marketing-stack-2026/) - Complete AI tool stack for e-commerce marketing
 - [Claude Code weekly limit +50% sprint plan](https://www.vozai.net/en/tool-comparisons/claude-code-weekly-limit-boost-ecommerce-workflows/) - 8-week batch task list for cross-border DTC teams (May 13 to July 13, 2026)
+- [Gemini Team vs ChatGPT Business vs Claude Team](https://www.vozai.net/en/tool-comparisons/gemini-team-vs-chatgpt-business-vs-claude-team/) - Same $20 seat: Shopify write access, usage limits, and cost by team size
 - [Claude for Small Business vs ChatGPT/Gemini/Copilot](https://www.vozai.net/en/tool-comparisons/anthropic-claude-small-business-ecommerce/) - How Anthropic's small-business launch stacks up
 - [Routing marketing tasks across free LLM tiers](https://www.vozai.net/en/tool-comparisons/free-llm-tiers-marketing-task-routing/) - Split work across ChatGPT, Claude, and Gemini free tiers to run daily copy at $0 without hitting any cap
 
@@ -251,6 +254,7 @@
 ### Shopify
 
 - [AI Shopify product descriptions](https://www.vozai.net/en/seo/ai-shopify-product-descriptions/) - Scale product copy with AI
+- [Shopify product sessions reports](https://www.vozai.net/en/seo/shopify-product-sessions-report-seo-page-fixes/) - Find pages with views but no add-to-carts, split by channel, and decide what to fix first
 - [Shopify SEO for AI search](https://www.vozai.net/en/seo/shopify-seo-ai-search-2026/) - Optimize Shopify stores for Google + AI search
 - [Shopify Translate & Adapt Auto-sync](https://www.vozai.net/en/seo/shopify-translate-adapt-auto-sync-multilingual-seo/) - Weekly AI translation in up to 8 languages, what it overwrites, and the SEO fields it skips
 - [Shopify Agentic Storefronts](https://www.vozai.net/en/seo/shopify-agentic-storefronts-guide/) - Sell inside ChatGPT and AI assistants
