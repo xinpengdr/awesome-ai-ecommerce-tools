@@ -331,6 +331,7 @@
 - [AI refund agents: Amazon Connect vs Gorgias vs Intercom Fin](https://www.vozai.net/en/tool-comparisons/ai-refund-agents-amazon-connect-gorgias-intercom-fin-2026/) - Which agents can actually issue refunds, what guardrails each has, and four refund rules to set before January returns
 - [AI support cost per month: Gorgias vs Fin vs Zendesk](https://www.vozai.net/en/tool-comparisons/ai-support-cost-per-resolution-2027/) - Bills at 300 and 2,000 conversations with seats and overage
 - [Shopify Inbox vs Microsoft Brand Agents vs Tidio Lyro](https://www.vozai.net/en/tool-comparisons/shopify-inbox-agent-vs-clarity-brand-agents-vs-tidio/) - On-site AI assistants compared, with Microsoft's Black Friday conversion data read critically
+- [QuatroChat](https://quatrochat.com/) - Free live chat widget and shared team inbox for online stores, with optional AI replies.
 - [AI returns management automation](https://www.vozai.net/en/seo/ai-returns-management-ecommerce-automation/) - Full reverse logistics chain from RMA to restocking with Loop Returns, ReturnGO, AfterShip, and Optoro (40-70% automatable per McKinsey)
 - [Shopping agent platforms compared: Sierra vs Fin vs Agentforce vs Decagon](https://www.vozai.net/en/tool-comparisons/brand-shopper-agent-platforms-comparison-2026/) - Four billing models for four company sizes, Sierra's Stripe payments inside calls, and three questions to settle before buying
 
