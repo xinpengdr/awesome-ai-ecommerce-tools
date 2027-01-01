@@ -177,6 +177,7 @@
 - [Copy.ai](https://www.copy.ai/) - AI copywriting with workflow automation. [Copy.ai vs ChatGPT](https://www.vozai.net/en/tool-comparisons/copy-ai-vs-chatgpt-marketing/) | [Does Copy.ai use ChatGPT?](https://www.vozai.net/en/ads-copy/does-copy-ai-use-chatgpt/)
 - [Writesonic](https://writesonic.com/) - AI writer with SEO optimization. [Writesonic vs Jasper](https://www.vozai.net/en/tool-comparisons/writesonic-vs-jasper-2026/)
 - [Gemini API](https://aistudio.google.com/) - Free API key for scripted bulk content. [Bulk-generate listings on the free tier](https://www.vozai.net/en/seo/gemini-api-free-tier-bulk-listing-generation/) - script + free RPD math for thousands of draft listings overnight
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio, API with tools+reasoning.
 
 ### Open-Source / Local AI
 
